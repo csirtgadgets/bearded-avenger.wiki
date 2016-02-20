@@ -1,4 +1,5 @@
-### CentOS 7.1
+# CentOS 7.1
+## Vagrant
 ```
 $ export VAGRANT_VAGRANT_FILE=Vagrantfile.centos
 $ vagrant up
