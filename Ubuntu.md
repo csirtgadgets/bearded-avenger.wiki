@@ -1,5 +1,5 @@
 # Ubuntu 14 LTS
-## Clean Install
+## From Scratch
 1. pull the [latest release](https://github.com/csirtgadgets/bearded-avenger/releases)
 1. install
 
