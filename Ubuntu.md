@@ -13,8 +13,7 @@ $ cif -V
 ```
 $ vagrant up
 $ vagrant ssh
-$ workon cif
-$ cd /vagrant; supervisord -c hacking/develop.conf
-$ cd /vagrant; cif-smrt -r rules/default -d --test # new window
-$ cif --itype ipv4 --limit 5 -d
+$ cd /vagrant; vex cif supervisord -c hacking/develop.conf
+$ cd /vagrant; vex cif cif-smrt -r rules/default -d --test # new window
+$ vex cif --itype ipv4 --limit 5 -d
 ```
