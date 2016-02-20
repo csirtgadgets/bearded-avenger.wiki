@@ -15,6 +15,6 @@ $ vagrant up
 $ vagrant ssh
 $ workon cif
 $ cd /vagrant; supervisord -c hacking/develop.conf
-$ cif-smrt -r rules/default -d --test # new window
+$ cd /vagrant; cif-smrt -r rules/default -d --test # new window
 $ cif --itype ipv4 --limit 5 -d
 ```
