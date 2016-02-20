@@ -13,6 +13,6 @@ $ cd /vagrant; supervisord -c hacking/develop.conf
 1. in a separate window
 
   ```
-$ cd /vagrant; cif-smrt -r rules/default/drg.yml -d --test
 $ cif -d -p
+$ cd /vagrant; cif-smrt -r rules/default/drg.yml -d --test
   ```
