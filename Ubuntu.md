@@ -1,11 +1,11 @@
 # Ubuntu 14 LTS
-## Clean Install [localhost]
+## Clean Install
 ```
 $ sudo apt-get update && sudo apt-get install -y python-pip
 $ sudo pip install ansible
 $ tar -zxvf bearded-avenger-X.X.X.tar.gz
 $ cd bearded-avenger-X.X.X
-$ sudo ansible-playbook -i "localhost," -c local deployment/ansible/ubuntu.yml
+$ sudo ansible-playbook -i "localhost," -c local deployment/ubuntu14/ansible/localhost.yml
 $ cif -V
 ```
 
