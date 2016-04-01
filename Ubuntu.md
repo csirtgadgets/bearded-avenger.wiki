@@ -5,12 +5,9 @@
 1. install
 
   ```
-$ sudo apt-get update && sudo apt-get install -y python-pip
-$ sudo pip install ansible==1.9.4
 $ tar -zxvf bearded-avenger-X.X.X.tar.gz
 $ cd bearded-avenger-X.X.X
-$ ansible-playbook -i "localhost," -c local deployment/ubuntu14/ansible/localhost.yml
-$ cif -V
+$ sudo bash deployment/ubuntu14/ansible/bootstrap.sh
   ```
 
 ## Vagrant
