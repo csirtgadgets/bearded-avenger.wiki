@@ -14,7 +14,7 @@ $ sudo bash deployment/ubuntu14/ansible/bootstrap.sh
 $ vagrant up
 $ vagrant ssh
 $ cd /vagrant; vex cif supervisord -c hacking/develop.conf
-$ cd /vagrant; vex cif cif-smrt -r rules/default -d --test # new window
+$ cd /vagrant; vex cif cif-smrt --token 1234 -r rules/default -d --test # new window
 $ vex cif cif -d -p
 $ vex cif cif --itype ipv4 --limit 15
 ```
