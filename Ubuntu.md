@@ -1,7 +1,7 @@
 # Ubuntu 14 LTS
 ## From Scratch
 1. pull the [latest release](https://github.com/csirtgadgets/bearded-avenger/releases)
-1. install
+1. install  
 
   ```
 $ tar -zxvf bearded-avenger-X.X.X.tar.gz
