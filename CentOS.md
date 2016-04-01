@@ -24,5 +24,5 @@ $ cd /vagrant; supervisord -c hacking/develop.conf
 
   ```
 $ cif -d -p
-$ cd /vagrant; cif-smrt -r rules/default/drg.yml -d --test
+$ cd /vagrant; cif-smrt --token 1234 -r rules/default/drg.yml -d --test
   ```
