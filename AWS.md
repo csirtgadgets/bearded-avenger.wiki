@@ -28,8 +28,8 @@ $ cd bearded-avenger-X.X.X
   $ cp deployment/aws/site.yml.example deployment/aws/site.yml
   ```
 
-1. execute the bootstrap script
+1. execute the bootstrap script, takes ~10m to complete..
 
   ```
-$ sudo bash deployment/aws/bootstrap.sh
+$ bash deployment/aws/bootstrap.sh
   ```
