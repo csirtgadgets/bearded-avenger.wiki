@@ -1,6 +1,6 @@
 # AWS - Ubuntu 14 LTS
 ## From Scratch
-1. install ansible>=2.0.0 and aws via pip
+1. install `ansible` and `aws` via pip
 
   ```
   $ sudo pip install awscli awsebcli ansible>=2.0
@@ -23,6 +23,11 @@ $ cd bearded-avenger-X.X.X
   ```
 
 1. copy `deployment/aws/site.yml.example` to `deployment/aws/site.yml` and fill in the variables with your VPC information
+
+  ```
+  $ cp deployment/aws/site.yml.example deployment/aws/site.yml
+  ```
+
 1. execute the bootstrap script
 
   ```
