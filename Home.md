@@ -9,6 +9,7 @@ $ pip install -r requirements.txt supervisor==3.2.1
 $ python setup.py develop
 $ supervisord -c hacking/develop.conf
 $ cif-smrt -r rules/default -d --token 1234 --test
+$ cif -d -p
 $ cif -q bigclarks.com -d
 ```
 
