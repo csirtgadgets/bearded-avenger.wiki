@@ -7,8 +7,8 @@ Current master build status:
 ```bash
 $ pip install -r requirements.txt supervisor==3.2.1
 $ python setup.py develop
-$ cp hacking/develop.conf local.conf
-$ supervisord -c local.conf
+$ cp hacking/develop.conf hacking/local.conf
+$ supervisord -c hacking/local.conf
 $ cif-smrt -r rules/default -d --token 1234 --test
 $ cif -d -p
 $ cif -q bigclarks.com -d
