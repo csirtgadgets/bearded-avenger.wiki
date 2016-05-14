@@ -7,6 +7,6 @@ $ cif-storage -d --store sqlite --token-create-smrt cif-smrt.yml
 $ cif-storage -d --store sqlite --token-create-hunter cif-hunter.yml
 $ supervisord -c hacking/local.conf
 $ cif --config cif.yml -p
-$ cif-smrt --config cif-smrt.yml --test -r rules/default/csirtg.yml
-$ cif --itype ipv4
+$ cif-smrt --config cif-smrt.yml --test -r rules/default/csirtg.yml --feed port-scanners -d
+$ cif --config cif.yml --itype ipv4
 ```
