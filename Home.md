@@ -7,7 +7,7 @@ Current master build status:
 ```bash
 $ tar -zxvf cif-3.x.x.tar.gz
 $ cd cif-3.x.x
-$ pip install -r requirements.txt supervisor==3.2.1
+$ pip install -r requirements.txt
 $ python setup.py develop
 $ mkdir -p log && cp hacking/develop.conf hacking/local.conf
 $ cif-store -d --token-create-admin cif.yml
