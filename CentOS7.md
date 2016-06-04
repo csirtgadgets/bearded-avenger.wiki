@@ -1,4 +1,4 @@
-# EasyButton(tm)
+# EasyButton
   ```
 $ tar -zxvf cif-3.X.X.tar.gz
 $ cd cif-3.X.X
