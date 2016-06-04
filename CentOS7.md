@@ -16,7 +16,6 @@ $ cd cif-3.X.X
 $ export VAGRANT_VAGRANTFILE=Vagrantfile.centos7
 $ vagrant up && vagrant ssh
 $ workon cif && cd /vagrant
-$ pip install supervisor==3.2.1
 $ mkdir -p log && cp hacking/develop.conf hacking/local.conf
 $ cif-store -d --token-create-admin cif.yml
 $ cif-store -d --token-create-hunter cif-hunter.yml
