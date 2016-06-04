@@ -3,7 +3,7 @@
 1. install `ansible` and `aws` via pip
 
   ```
-  $ sudo pip install awscli awsebcli ansible>=2.0
+  $ pip install awscli awsebcli ansible>=2.0
   ```
 
 1. make sure `~/.aws/credentials` is configured properly with a `default` profile
@@ -18,18 +18,19 @@ aws_secret_access_key = XXXXXXXX
 1. un-tar  
 
   ```
-$ tar -zxvf bearded-avenger-X.X.X.tar.gz
-$ cd bearded-avenger-X.X.X
+$ tar -zxvf cif-3.X.X.tar.gz
+$ cd cif-3.X.X
   ```
 
-1. copy `deployment/aws/site.yml.example` to `deployment/aws/site.yml` and fill in the variables with your VPC information
+1. copy `deployment/ubuntu14/aws.yml.example` to `deployment/ubuntu14/aws.yml` and fill in the variables with your VPC information
 
   ```
-  $ cp deployment/aws/site.yml.example deployment/aws/site.yml
+  $ cp deployment/ubuntu14/aws.yml.example deployment/ubuntu14/aws.yml
   ```
 
-1. execute the bootstrap script, takes ~10m to complete..
+1. execute ansible, takes ~10m to complete..
 
   ```
-$ bash deployment/aws/bootstrap.sh
+$ cd deployment/ubuntu14
+$ ansible-playbook aws.yml -vv
   ```
