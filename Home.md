@@ -14,6 +14,8 @@ $ cif-store -d --token-create-admin cif.yml
 $ cif-store -d --token-create-hunter cif-hunter.yml
 $ cif-store -d --token-create-smrt csirtg-smrt.yml
 $ supervisord -c hacking/local.conf
+
+# new window
 $ cif --config cif.yml -p
 $ csirtg-smrt --config csirtg-smrt.yml --test -r rules/default/csirtg.yml -d
 $ cif --config cif.yml --itype ipv4
