@@ -1,4 +1,4 @@
-# Currently blocked by: https://github.com/csirtgadgets/bearded-avenger/issues/63
+# Currently [blocked](https://github.com/csirtgadgets/bearded-avenger/issues/63)
 
 # Ubuntu 16 LTS
 ```
