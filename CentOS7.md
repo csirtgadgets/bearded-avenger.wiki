@@ -13,7 +13,7 @@ $ sudo bash deployment/easybutton.sh
 1. boot vagrant
 
   ```
-$ export VAGRANT_VAGRANT_FILE=Vagrantfile.centos
+$ export VAGRANT_VAGRANT_FILE=Vagrantfile.centos7
 $ vagrant up
 $ workon cif
 $ cd /vagrant; supervisord -c hacking/develop.conf
