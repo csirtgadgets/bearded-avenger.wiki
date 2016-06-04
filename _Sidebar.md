@@ -1,5 +1,5 @@
 * Installation Guides
- * [Ubuntu14](Ubuntu14)
+ * [Ubuntu14LTS](Ubuntu14LTS)
  * [CentOS7](CentOS7)
  * [Vagrant](Vagrant)
 * [Integration Guides](IntegrationGuides)
