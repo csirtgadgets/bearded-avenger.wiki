@@ -9,7 +9,7 @@ $ tar -zxvf cif-3.x.x.tar.gz
 $ cd cif-3.x.x
 $ pip install -r requirements.txt supervisor==3.2.1
 $ python setup.py develop
-$ mkdir log && cp hacking/develop.conf hacking/local.conf
+$ mkdir -p log && cp hacking/develop.conf hacking/local.conf
 $ cif-store -d --token-create-admin cif.yml
 $ cif-store -d --token-create-hunter cif-hunter.yml
 $ cif-store -d --token-create-smrt csirtg-smrt.yml
