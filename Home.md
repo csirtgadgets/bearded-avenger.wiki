@@ -5,6 +5,8 @@ Current master build status:
 ## QuickStart
 
 ```bash
+$ tar -zxvf cif-3.x.x.tar.gz
+$ cd cif-3.x.x
 $ pip install -r requirements.txt supervisor==3.2.1
 $ python setup.py develop
 $ cp hacking/develop.conf hacking/local.conf
