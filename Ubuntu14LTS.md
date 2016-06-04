@@ -14,9 +14,12 @@ $ tar -zxvf cif-3.X.X.tar.gz
 $ cd cif-3.X.X
 $ vagrant up && vagrant ssh
 $ workon cif && cd /vagrant
-$ mkdir log && cp hacking/develop.conf /hacking/local.conf
+$ mkdir -p log && cp hacking/develop.conf hacking/local.conf
+$ cif-store -d --token-create-admin cif.yml
+$ cif-store -d --token-create-hunter cif-hunter.yml
+$ cif-store -d --token-create-smrt csirtg-smrt.yml
 $ supervisord -c hacking/local.conf
-$ cif -d -p # new window
-$ csirtg-smrt -r rules/default/csirtg.yml -d --test
+$ workon cif && cif -d -p # new window
+$ csirtg-smrt --config csirtg-smrt.yml -r rules/default/csirtg.yml -d --test
 $ cif --itype ipv4
 ```
