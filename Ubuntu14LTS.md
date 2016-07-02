@@ -1,8 +1,18 @@
-# EasyButton
+# EasyButton - SQLite
 ```
 $ tar -zxvf cif-3.X.X.tar.gz
 $ cd cif-3.X.X
 $ sudo bash deployment/easybutton.sh
+$ sudo su - cif
+$ csirtg-smrt -d --test -r /etc/cif/rules/default/csirtg.yml
+$ cif --itype ipv4
+```
+
+# EasyButton - Elasticsearch
+```
+$ tar -zxvf cif-3.X.X.tar.gz
+$ cd cif-3.X.X/deployment/ubuntu14
+$ sudo bash bootstrap_elasticsearch.sh
 $ sudo su - cif
 $ csirtg-smrt -d --test -r /etc/cif/rules/default/csirtg.yml
 $ cif --itype ipv4
