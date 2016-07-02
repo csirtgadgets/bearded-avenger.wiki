@@ -24,7 +24,7 @@ $ cif --config cif.yml --itype ipv4
 # Docker
 ## Run
 ```bash
-$ docker pull csirtgadgets/cif:3-latest
+$ docker pull csirtgadgets/cif:latest
 $ docker run --name cif -p 5000:5000 csirtgadgets/cif
 ```
 ## Configure
