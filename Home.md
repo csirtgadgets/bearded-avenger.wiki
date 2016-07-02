@@ -21,6 +21,12 @@ $ csirtg-smrt --config csirtg-smrt.yml --test -r rules/default/csirtg.yml -d
 $ cif --config cif.yml --itype ipv4
 ```
 
+# Docker
+```bash
+$ docker pull csirtgadgets/cif:latest
+$ docker run -p 5000:5000 csirtgadgets/cif
+```
+
 ## Getting Help
  * [the Wiki](https://github.com/csirtgadgets/bearded-avenger/wiki)
  * [Known Issues](https://github.com/csirtgadgets/bearded-avenger/issues?labels=bug&state=open) 
