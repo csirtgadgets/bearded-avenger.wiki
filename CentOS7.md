@@ -1,7 +1,7 @@
 # EasyButton
   ```
-$ tar -zxvf cif-3.X.X.tar.gz
-$ cd cif-3.X.X
+$ tar -zxvf cif-3.X.X.tar.gz - if you download the file from github - it will download as bearded-avenger-master.zip and therefore this command will not work.
+$ cd cif-3.X.X - you can rename to cif-3.x.x after extraction.
 $ sudo bash deployment/easybutton.sh
 $ pip install -r requirements.txt
 $ python setup.py develop
