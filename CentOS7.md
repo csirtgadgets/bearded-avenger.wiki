@@ -8,9 +8,16 @@ $ python setup.py develop
 
 Following commands will be available
 cif           
-cif-httpd       
+cif-gatherer  
+cif-httpd     
+cif-hunter    
 cif-router    
-cif-store  
+cifscreds     
+cifsdd        
+cifs.idmap    
+cifsiostat    
+cif-store     
+cifs.upcall   
 cif-tokens 
 
 $ mkdir -p log && cp hacking/develop.conf hacking/local.conf
