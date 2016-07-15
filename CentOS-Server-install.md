@@ -1,6 +1,6 @@
 CIFers,
 
-During my test with CentOS - Minimal Install one must install requirements before running the deployment script.
+During test with CentOOS, one must install requirements before running the deployment script.
 
 bash
 ```
