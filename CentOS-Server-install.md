@@ -1,6 +1,6 @@
 CIFers,
 
-During test with CentOOS, one must install requirements before running the deployment script.
+During test with CentOS, one must install requirements before running the deployment script.
 
 bash
 ```
