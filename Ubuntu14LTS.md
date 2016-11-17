@@ -3,10 +3,12 @@
 $ tar -zxvf cif-3.X.X.tar.gz
 $ cd cif-3.X.X
 $ sudo bash deployment/easybutton.sh
+$ sudo service csirtg-smrt stop
 $ sudo su - cif
-$ csirtg-smrt -d --test -r /etc/cif/rules/default/csirtg.yml -f port-scanners
+$ csirtg-smrt --client cif --fireball -r /etc/cif/rules/default/csirtg.yml -f port-scanners -d
 $ cif --itype ipv4
 $ cif-tokens
+$ sudo service csirtg-smrt start
 ```
 
 # EasyButton - Elasticsearch
@@ -15,7 +17,7 @@ $ tar -zxvf cif-3.X.X.tar.gz
 $ cd cif-3.X.X/deployment/ubuntu14
 $ sudo bash bootstrap_elasticsearch.sh
 $ sudo su - cif
-$ csirtg-smrt -d --test -r /etc/cif/rules/default/csirtg.yml -f port-scanners
+$ csirtg-smrt --client cif --fireball -r /etc/cif/rules/default/csirtg.yml -f port-scanners -d
 $ cif --itype ipv4
 $ cif-tokens
 ```
@@ -33,7 +35,7 @@ $ cif-store -d --token-create-smrt csirtg-smrt.yml
 $ supervisord -c hacking/local.conf
 
 $ workon cif && cif -d -p # new window
-$ csirtg-smrt --config csirtg-smrt.yml -r rules/default/csirtg.yml -d --test
+$ csirtg-smrt --client cif --fireball --config csirtg-smrt.yml -r rules/default/csirtg.yml -d
 $ cif --itype ipv4
 ```
 
@@ -51,7 +53,7 @@ $ cif-store -d --token-create-smrt csirtg-smrt.yml
 $ supervisord -c hacking/local.conf
 
 $ workon cif && cif -d -p # new window
-$ csirtg-smrt --config csirtg-smrt.yml -r rules/default/csirtg.yml -d --test
+$ csirtg-smrt --client cif --fireball --config csirtg-smrt.yml -r rules/default/csirtg.yml -d
 $ cif --itype ipv4
 ```
 
