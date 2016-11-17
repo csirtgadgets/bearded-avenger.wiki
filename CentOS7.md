@@ -4,7 +4,7 @@ $ tar -zxvf cif-3.X.X.tar.gz
 $ cd cif-3.X.X
 $ sudo bash deployment/easybutton.sh
 $ sudo su - cif
-$ csirtg-smrt -d --test -r /etc/cif/rules/default/csirtg.yml
+$ csirtg-smrt --client cif --fireball -r /etc/cif/rules/default/csirtg.yml -d
 $ cif --itype ipv4
   ```
 
@@ -27,6 +27,6 @@ $ export VAGRANT_VAGRANTFILE=Vagrantfile.centos7
 $ vagrant ssh
 $ workon cif && cd /vagrant
 $ cif -d -p
-$ csirtg-smrt --config csirtg-smrt.yml -r rules/default/csirtg.yml -d --test
+$ csirtg-smrt --client cif --fireball --config csirtg-smrt.yml -r rules/default/csirtg.yml -d
 $ cif --itype ipv4
   ```
