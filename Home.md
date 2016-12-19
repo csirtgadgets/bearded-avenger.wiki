@@ -1,8 +1,6 @@
 # Getting Started
 ### MAKE SURE YOU'RE USING ONE OF THE [RELEASES](/csirtgadgets/bearded-avenger/releases)
 
-Current master build status:  [![Travis](https://travis-ci.org/csirtgadgets/bearded-avenger.svg?branch=master)](https://travis-ci.org/csirtgadgets/bearded-avenger)
-
 ## QuickStart [Development Guide]
 This assumes you have a proper Python dev already environment properly configured. If you need help getting started with this, checkout one of our [installation guides](Ubuntu14LTS).
 ```bash
