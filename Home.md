@@ -21,11 +21,6 @@ $ csirtg-smrt --client cif --config csirtg-smrt.yml -r rules/default/csirtg.yml 
 $ cif --config cif.yml --itype ipv4
 ```
 
-## Getting Help
- * [the Wiki](https://github.com/csirtgadgets/bearded-avenger/wiki)
- * [Known Issues](https://github.com/csirtgadgets/bearded-avenger/issues?labels=bug&state=open) 
- * [FAQ](https://github.com/csirtgadgets/bearded-avenger/issues?labels=faq)
-
 # Getting Involved
 There are many ways to get involved with the project. If you have a new and exciting feature, or even a simple bugfix, simply [fork the repo](https://help.github.com/articles/fork-a-repo), create some simple test cases, [generate a pull-request](https://help.github.com/articles/using-pull-requests) and give yourself credit!
 
