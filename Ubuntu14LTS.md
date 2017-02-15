@@ -22,41 +22,6 @@ $ cif --itype ipv4
 $ cif-tokens
 ```
 
-# Vagrant - SQLite
-```
-$ tar -zxvf cif-3.X.X.tar.gz
-$ cd cif-3.X.X
-$ vagrant up && vagrant ssh
-$ workon cif && cd /vagrant
-$ mkdir -p log && cp hacking/develop.conf hacking/local.conf
-$ cif-store -d --token-create-admin cif.yml
-$ cif-store -d --token-create-hunter cif-router.yml
-$ cif-store -d --token-create-smrt csirtg-smrt.yml
-$ supervisord -c hacking/local.conf
-
-$ workon cif && cif -d -p # new window
-$ csirtg-smrt --client cif --fireball --config csirtg-smrt.yml -r rules/default/csirtg.yml -d
-$ cif --itype ipv4
-```
-
-# Vagrant - ElasticSearch
-```
-$ tar -zxvf cif-3.X.X.tar.gz
-$ cd cif-3.X.X
-$ export VAGRANT_VAGRANTFILE=Vagrantfile_es
-$ vagrant up && vagrant ssh
-$ workon cif && cd /vagrant
-$ mkdir -p log && cp hacking/develop.conf hacking/local.conf
-$ cif-store -d --token-create-admin cif.yml
-$ cif-store -d --token-create-hunter cif-router.yml
-$ cif-store -d --token-create-smrt csirtg-smrt.yml
-$ supervisord -c hacking/local.conf
-
-$ workon cif && cif -d -p # new window
-$ csirtg-smrt --client cif --fireball --config csirtg-smrt.yml -r rules/default/csirtg.yml -d
-$ cif --itype ipv4
-```
-
 # Amazon Web Services
 1. install `ansible` and `aws` via pip
 
