@@ -1,5 +1,3 @@
-# Currently [blocked](https://github.com/csirtgadgets/bearded-avenger/issues/63)
-
 # Ubuntu 16 LTS
 ```
 $ tar -zxvf cif-3.X.X.tar.gz
