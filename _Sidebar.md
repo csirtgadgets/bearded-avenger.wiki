@@ -3,7 +3,7 @@
  * [Ubuntu16LTS](Ubuntu16LTS)
  * [CentOS7](CentOS7)
  * [Docker](Docker)
- * [AWS](Amazon Web Services)
+ * [AWS](AWS)
 * [Integration Guides](IntegrationGuides)
 * [Client SDKs](SDK)
 * [Development](API)
