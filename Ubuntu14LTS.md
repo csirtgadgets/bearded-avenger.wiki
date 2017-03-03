@@ -2,7 +2,8 @@
 ```
 $ tar -zxvf cif-3.X.X.tar.gz
 $ cd cif-3.X.X
-$ sudo bash deployment/easybutton.sh
+$ cd deployment
+$ sudo bash easybutton.sh
 $ sudo service csirtg-smrt stop
 $ sudo su - cif
 $ csirtg-smrt --client cif --fireball -r /etc/cif/rules/default/csirtg.yml -f port-scanners -d
