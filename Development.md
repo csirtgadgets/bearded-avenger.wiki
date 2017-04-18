@@ -1,5 +1,5 @@
 ## QuickStart [Development Guide]
-This assumes you have a proper Python dev already environment properly configured. If you need help getting started with this, checkout one of our [installation guides](Ubuntu14LTS).
+This assumes you have a proper Python dev already environment properly configured. If you need help getting started with this, checkout one of our [installation guides](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki).
 ```bash
 $ tar -zxvf cif-3.x.x.tar.gz
 $ cd cif-3.x.x
