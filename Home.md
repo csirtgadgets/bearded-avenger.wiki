@@ -1,6 +1,9 @@
 # Getting Started
-### MAKE SURE YOU'RE USING ONE OF THE [RELEASES](/csirtgadgets/bearded-avenger/releases).
-Releases are usually a little more stable than the master branch, in that *some* basic deployment testing for Ubuntu and CentOS has been performed using an SQLite backend.
+**Do NOT try to install from the master repo.**
+
+For installation instructions and various unix distribution guides, use the **DeploymentKit**.
+
+https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki
 
 # Getting Involved
 There are many ways to get involved with the project. If you have a new and exciting feature, or even a simple bugfix, simply [fork the repo](https://help.github.com/articles/fork-a-repo), create some simple test cases, [generate a pull-request](https://help.github.com/articles/using-pull-requests) and give yourself credit!
