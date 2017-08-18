@@ -1,4 +1,5 @@
 * [Home](Home)
+* [the CIFv3 Book](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki/The-CIFv3-Book)
 * [Installation Guides](https://github.com/csirtgadgets/bearded-avenger-deploymentkit/wiki)
 * [Development](Development)
   * [Helpful Tools](Development-Tools)
