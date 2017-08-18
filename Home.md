@@ -13,3 +13,20 @@ If you've never worked on a GitHub project, [this is a good piece](https://guide
 * [How To Contribute](contributing.md)  
 * [Mailing List](https://groups.google.com/forum/#!forum/ci-framework)  
 * [Project Page](http://csirtgadgets.org/collective-intelligence-framework/)
+
+# Architecture
+```
+                                                              cif-gatherer
+                                                               ^        +
+                                                               |        |
+                                                               +        v
+csirtg-smrt +--> cifsdk  +--------->  cif-httpd +------------> cif-router +-----> cif-store +-----> elasticsearch
+                                                               +
+                                           ^                   |        ^
+                                           |                   |        |
+                                           |                   v        +
+                                           |                   cif-hunter
+                                           +
+
+                                        cifsdk
+```
